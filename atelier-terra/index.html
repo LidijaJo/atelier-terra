@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="sr-Latn" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keramička radionica Vračar | ATELIER TERRA | Za početnike</title>
+  <meta name="description" content="Keramička radionica ATELIER TERRA na Vračaru u Beogradu. Radionice za odrasle i početnike, bez prethodnog iskustva. Rezerviši svoje mesto već danas.">
+  <!-- TEST sajt: pretraživači ga ne indeksiraju. Za pravi sajt promeniti u "index, follow" (vidi README.md). -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://atelier-terra.vercel.app/">
+  <link rel="alternate" hreflang="sr-Latn" href="https://atelier-terra.vercel.app/">
+  <link rel="alternate" hreflang="sr-Cyrl" href="https://atelier-terra.vercel.app/index-cir.html">
+  <link rel="alternate" hreflang="x-default" href="https://atelier-terra.vercel.app/">
+  <meta name="theme-color" content="#39342F">
+
+  <!-- Pregled pri deljenju (Open Graph i Twitter/X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ATELIER TERRA">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://atelier-terra.vercel.app/">
+  <meta property="og:title" content="Keramička radionica Vračar | ATELIER TERRA">
+  <meta property="og:description" content="Keramička radionica ATELIER TERRA na Vračaru u Beogradu. Radionice za odrasle i početnike, bez prethodnog iskustva. Rezerviši svoje mesto već danas.">
+  <meta property="og:image" content="https://atelier-terra.vercel.app/assets/img/og-atelier-terra.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Polaznici radionice oblikuju glinu u keramičkom studiju ATELIER TERRA na Vračaru">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Keramička radionica Vračar | ATELIER TERRA">
+  <meta name="twitter:description" content="Keramička radionica ATELIER TERRA na Vračaru u Beogradu. Radionice za odrasle i početnike, bez prethodnog iskustva. Rezerviši svoje mesto već danas.">
+  <meta name="twitter:image" content="https://atelier-terra.vercel.app/assets/img/og-atelier-terra.jpg">
+  <meta name="twitter:image:alt" content="Polaznici radionice oblikuju glinu u keramičkom studiju ATELIER TERRA na Vračaru">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Glavna slika se učitava odmah, pre ostalog sadržaja -->
+  <link rel="preload" as="image" href="assets/img/hero.webp" type="image/webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <!-- Samo debljine fontova koje stranica zaista koristi -->
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Strukturisani podaci (JSON-LD). PRIVREMENI: adresa, telefon i email – zameniti stvarnim podacima,
+       isto kao na stranici. Ocene i recenzije se namerno ne upisuju. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://atelier-terra.vercel.app/#studio",
+    "name": "ATELIER TERRA",
+    "description": "ATELIER TERRA je kreativni prostor namenjen svima koji žele da istraže svet keramike.",
+    "url": "https://atelier-terra.vercel.app/",
+    "image": "https://atelier-terra.vercel.app/assets/img/og-atelier-terra.jpg",
+    "logo": "https://atelier-terra.vercel.app/assets/favicon.svg",
+    "telephone": "xxx xxxx xxx",
+    "email": "info@atelierterra.example",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ulica i broj",
+      "addressLocality": "Grad",
+      "addressCountry": "RS"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Vračar, Beograd"
+    },
+    "currenciesAccepted": "RSD",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "18:00",
+        "closes": "21:00"
+      }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Radionice keramike",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Uvod u keramiku",
+            "description": "Upoznaj glinu, osnovne tehnike oblikovanja i napravi svoj prvi keramički predmet."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Grnčarski točak",
+            "description": "Otkrij čaroliju rada na grnčarskom točku i nauči kako nastaju keramički oblici."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Dekoracija i glaziranje",
+            "description": "Istraži boje, teksture i različite tehnike dekoracije keramičkih predmeta."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Kreativno druženje",
+            "description": "Provedi prijatno vreme u kreativnom okruženju i stvaraj zajedno sa drugima."
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Paket od četiri termina",
+          "price": "12000",
+          "priceCurrency": "RSD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pojedinačni termin",
+          "price": "3500",
+          "priceCurrency": "RSD"
+        }
+      ]
+    }
+  }
+  </script>
+
+  <!-- Označava da je JavaScript dostupan (animacije pojavljivanja se uključuju samo tada). -->
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
+
+  <!-- ============================================================
+       1. ZAGLAVLJE I NAVIGACIJA
+       ============================================================ -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#pocetak" aria-label="ATELIER TERRA – na početak stranice">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <path d="M14 7h12M16 7c0 4-7 7-7 16 0 6 5 10 11 10s11-4 11-10c0-9-7-12-7-16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M11.5 22.5c5 2 12 2 17 0" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
+        </svg>
+        <span class="brand-name">Atelier Terra</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="glavni-meni" data-nav-toggle>
+        <span class="nav-toggle-label">Meni</span>
+        <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="glavni-meni" aria-label="Glavna navigacija" data-nav>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#o-nama">O nama</a></li>
+          <li><a class="nav-link" href="#radionice">Radionice</a></li>
+          <li><a class="nav-link" href="#cene">Termini i cene</a></li>
+          <li><a class="nav-link" href="#proces">Proces izrade</a></li>
+          <li><a class="nav-link" href="#galerija">Galerija</a></li>
+          <li><a class="nav-link" href="#kontakt">Kontakt</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="#prijava">Rezerviši mesto</a>
+        <!-- lang-switch --><div class="lang-switch" role="group" aria-label="Pismo"><span class="lang-link is-current" aria-current="page" lang="sr-Latn">Lat</span><span class="lang-sep" aria-hidden="true">/</span><a class="lang-link" href="index-cir.html" lang="sr-Cyrl" hreflang="sr-Cyrl" title="Ћирилица" data-lang-link>Ћир</a></div><!-- /lang-switch -->
+      </nav>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+
+    <!-- ============================================================
+         2. HERO
+         ============================================================ -->
+    <section class="hero" id="pocetak" aria-labelledby="hero-naslov">
+      <img class="hero-img"
+           src="assets/img/hero.webp"
+           width="1600" height="903"
+           alt="Polaznici radionice oblikuju glinu za dugim stolovima u keramičkom studiju ATELIER TERRA na Vračaru, sa belim zasvođenim zidovima, policama punim keramike i pletenim lampama"
+           fetchpriority="high" decoding="async">
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title" id="hero-naslov">Oblikuj svoju<br> kreativnost<span class="visually-hidden"> – keramička radionica na Vračaru, Beograd</span></h1>
+        <p class="hero-lead">Otkrij svet keramike, upoznaj rad sa glinom i napravi nešto što je samo tvoje.</p>
+        <a class="btn btn-primary btn-lg" href="#radionice">Otkrij radionice</a>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         3. O NAMA
+         ============================================================ -->
+    <section class="section about" id="o-nama" aria-labelledby="o-nama-naslov">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title" id="o-nama-naslov">Mesto za kreativnost, igru i stvaranje</h2>
+          <p class="about-intro">ATELIER TERRA je kreativni prostor namenjen svima koji žele da istraže svet keramike.</p>
+          <p>Verujemo da kreativnost ne poznaje granice i da svako može da stvori nešto posebno svojim rukama.</p>
+          <p>Naše radionice pružaju priliku da usporiš svakodnevicu, upoznaš rad sa glinom i uživaš u procesu stvaranja.</p>
+          <p class="about-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5c3.5 0 4-6 8-6s4.5 6 8 6M4 17c3.5 0 4-3 8-3s4.5 3 8 3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            Nije potrebno prethodno iskustvo – samo dobra volja i želja da probaš nešto novo.
+          </p>
+        </div>
+
+        <figure class="about-media reveal">
+          <div class="about-frame">
+            <img src="assets/img/o-nama.webp"
+                 width="1400" height="1045"
+                 alt="Nasmejana žena u kecelji sedi za radnim stolom u keramičkoj radionici na Vračaru, okružena šoljama od gline"
+                 loading="lazy" decoding="async">
+          </div>
+          <figcaption class="about-caption">Rad sa glinom u opuštenoj atmosferi.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. RADIONICE
+         ============================================================ -->
+    <section class="section workshops" id="radionice" aria-labelledby="radionice-naslov">
+      <div class="container">
+        <header class="section-head section-head-split reveal">
+          <div>
+            <h2 class="section-title" id="radionice-naslov">Pronađi svoju radionicu</h2>
+          </div>
+          <p class="section-lead">Nije potrebno prethodno iskustvo. Dovoljna je želja da stvaraš.</p>
+        </header>
+
+        <ul class="workshop-grid" role="list">
+          <li class="workshop-card reveal">
+            <div class="workshop-media">
+              <img src="https://images.unsplash.com/photo-1781389004999-d1a7e41639c5?auto=format&fit=crop&w=900&h=675&q=75"
+                   srcset="https://images.unsplash.com/photo-1781389004999-d1a7e41639c5?auto=format&fit=crop&w=600&h=450&q=70 600w,
+                           https://images.unsplash.com/photo-1781389004999-d1a7e41639c5?auto=format&fit=crop&w=900&h=675&q=75 900w"
+                   sizes="(min-width: 700px) 45vw, 100vw"
+                   width="900" height="675"
+                   alt="Ruke oblikuju posudu od gline na stolu, pored alata za modelovanje"
+                   loading="lazy" decoding="async">
+            </div>
+            <div class="workshop-body">
+              <h3 class="workshop-title">Uvod u keramiku</h3>
+              <p>Upoznaj glinu, osnovne tehnike oblikovanja i napravi svoj prvi keramički predmet.</p>
+            </div>
+          </li>
+
+          <li class="workshop-card reveal">
+            <div class="workshop-media">
+              <img src="https://images.unsplash.com/photo-1764507768733-667e135d8cb9?auto=format&fit=crop&w=900&h=675&q=75"
+                   srcset="https://images.unsplash.com/photo-1764507768733-667e135d8cb9?auto=format&fit=crop&w=600&h=450&q=70 600w,
+                           https://images.unsplash.com/photo-1764507768733-667e135d8cb9?auto=format&fit=crop&w=900&h=675&q=75 900w"
+                   sizes="(min-width: 700px) 45vw, 100vw"
+                   width="900" height="675"
+                   alt="Žena oblikuje činiju na grnčarskom točku"
+                   loading="lazy" decoding="async">
+            </div>
+            <div class="workshop-body">
+              <h3 class="workshop-title">Grnčarski točak</h3>
+              <p>Otkrij čaroliju rada na grnčarskom točku i nauči kako nastaju keramički oblici.</p>
+            </div>
+          </li>
+
+          <li class="workshop-card reveal">
+            <div class="workshop-media">
+              <img src="https://images.unsplash.com/photo-1771523351104-03d9c2cc347c?auto=format&fit=crop&w=900&h=675&q=75"
+                   srcset="https://images.unsplash.com/photo-1771523351104-03d9c2cc347c?auto=format&fit=crop&w=600&h=450&q=70 600w,
+                           https://images.unsplash.com/photo-1771523351104-03d9c2cc347c?auto=format&fit=crop&w=900&h=675&q=75 900w"
+                   sizes="(min-width: 700px) 45vw, 100vw"
+                   width="900" height="675"
+                   alt="Činije sa glazurama i pigmentima u zemljanim i plavim tonovima na radnom stolu"
+                   loading="lazy" decoding="async">
+            </div>
+            <div class="workshop-body">
+              <h3 class="workshop-title">Dekoracija i glaziranje</h3>
+              <p>Istraži boje, teksture i različite tehnike dekoracije keramičkih predmeta.</p>
+            </div>
+          </li>
+
+          <li class="workshop-card reveal">
+            <div class="workshop-media">
+              <img src="https://images.unsplash.com/photo-1682868067843-11fbc221174a?auto=format&fit=crop&w=900&h=675&q=75"
+                   srcset="https://images.unsplash.com/photo-1682868067843-11fbc221174a?auto=format&fit=crop&w=600&h=450&q=70 600w,
+                           https://images.unsplash.com/photo-1682868067843-11fbc221174a?auto=format&fit=crop&w=900&h=675&q=75 900w"
+                   sizes="(min-width: 700px) 45vw, 100vw"
+                   width="900" height="675"
+                   alt="Grupa polaznica zajedno radi sa glinom za stolovima u svetloj radionici"
+                   loading="lazy" decoding="async">
+            </div>
+            <div class="workshop-body">
+              <h3 class="workshop-title">Kreativno druženje</h3>
+              <p>Provedi prijatno vreme u kreativnom okruženju i stvaraj zajedno sa drugima.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. TERMINI I CENE
+         ============================================================ -->
+    <section class="section pricing" id="cene" aria-labelledby="cene-naslov">
+      <div class="container pricing-grid">
+        <div class="pricing-intro reveal">
+          <h2 class="section-title" id="cene-naslov">Termini i cene</h2>
+          <p class="pricing-schedule">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Radionice se održavaju radnim danima, u popodnevnom terminu od 18 do 21 čas.</span>
+          </p>
+        </div>
+
+        <!-- Cenovnik u obliku liste: naziv, isprekidana linija, cena -->
+        <dl class="price-list reveal">
+          <div class="price-row">
+            <dt class="price-name">Paket od četiri termina</dt>
+            <dd class="price-amount"><span class="price-value">12.000</span> <span class="price-currency">RSD</span></dd>
+          </div>
+          <div class="price-row">
+            <dt class="price-name">Pojedinačni termin</dt>
+            <dd class="price-amount"><span class="price-value">3.500</span> <span class="price-currency">RSD</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. PROCES IZRADE
+         ============================================================ -->
+    <section class="section process" id="proces" aria-labelledby="proces-naslov">
+      <div class="container process-grid">
+        <div class="process-media reveal">
+          <figure class="process-photo-main">
+            <img src="https://images.unsplash.com/photo-1771523350488-32af5ba560e6?auto=format&fit=crop&w=1200&h=1500&q=75"
+                 srcset="https://images.unsplash.com/photo-1771523350488-32af5ba560e6?auto=format&fit=crop&w=700&h=875&q=70 700w,
+                         https://images.unsplash.com/photo-1771523350488-32af5ba560e6?auto=format&fit=crop&w=1200&h=1500&q=75 1200w"
+                 sizes="(min-width: 900px) 44vw, 100vw"
+                 width="1200" height="1500"
+                 alt="Ruke umrljane glinom oblikuju posudu na grnčarskom točku koji se okreće"
+                 loading="lazy" decoding="async">
+          </figure>
+          <figure class="process-photo-small">
+            <img src="https://images.unsplash.com/photo-1763824372146-95e9b6d90926?auto=format&fit=crop&w=700&h=525&q=75"
+                 width="700" height="525"
+                 alt="Redovi nepečenih keramičkih šolja koje se suše u radionici"
+                 loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <div class="process-content">
+          <header class="reveal">
+            <h2 class="section-title" id="proces-naslov">Svaki predmet ima svoju priču</h2>
+            <p class="section-lead">Od prvog dodira sa glinom do gotovog predmeta, svaki korak je deo kreativnog procesa.</p>
+          </header>
+
+          <ol class="steps" role="list">
+            <li class="step reveal">
+              <span class="step-num" aria-hidden="true">01</span>
+              <div>
+                <h3 class="step-title">Oblikovanje</h3>
+                <p>Glina dobija svoj prvi oblik kroz ručni rad ili korišćenje grnčarskog točka.</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="step-num" aria-hidden="true">02</span>
+              <div>
+                <h3 class="step-title">Sušenje</h3>
+                <p>Oblikovani predmeti se pažljivo suše i pripremaju za dalje faze.</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="step-num" aria-hidden="true">03</span>
+              <div>
+                <h3 class="step-title">Glaziranje</h3>
+                <p>Biraju se boje, teksture i završni izgled predmeta.</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="step-num" aria-hidden="true">04</span>
+              <div>
+                <h3 class="step-title">Pečenje</h3>
+                <p>Pečenjem keramika dobija svoju konačnu čvrstinu i izgled.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. GALERIJA
+         Svaka stavka je dugme koje otvara uvećan prikaz (lightbox).
+         data-full = adresa veće verzije fotografije.
+         ============================================================ -->
+    <section class="section gallery" id="galerija" aria-labelledby="galerija-naslov">
+      <div class="container">
+        <header class="section-head section-head-split reveal">
+          <div>
+            <h2 class="section-title" id="galerija-naslov">Stvaramo svojim rukama</h2>
+          </div>
+          <p class="section-lead">Svaki komad je drugačiji. Svaki nosi deo kreativnosti i ličnog izraza.</p>
+        </header>
+
+        <ul class="gallery-grid" role="list" data-gallery>
+          <li class="g-item g-tall reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img src="https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="1500"
+                   alt="Tri vaze organskih oblika od nepečene gline na kamenom postolju" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item g-big reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1705459965556-a80b1cf0fb5e?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img src="https://images.unsplash.com/photo-1705459965556-a80b1cf0fb5e?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="667"
+                   alt="Polaznici radionice za zajedničkim stolom oblikuju male posude od gline" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item g-tall reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1771523350747-638a89667c8f?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img src="https://images.unsplash.com/photo-1771523350747-638a89667c8f?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="1500"
+                   alt="Krupni kadar ruku prekrivenih glinom tokom oblikovanja – detalj teksture gline" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item g-wide reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1632819506620-cc0f984af43a?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img style="object-position: 50% 55%" src="https://images.unsplash.com/photo-1632819506620-cc0f984af43a?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="667"
+                   alt="Mladić za stolom kraj prozora oblikuje i dorađuje posudu od gline" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1587560555570-4d3f84dcee05?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img src="https://images.unsplash.com/photo-1587560555570-4d3f84dcee05?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="1500"
+                   alt="Keramičke činije sa glazurom u nijansama bele i smeđe, pogled odozgo" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item g-tall reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1777451440787-3f5bc84b8834?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img src="https://images.unsplash.com/photo-1777451440787-3f5bc84b8834?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="1500"
+                   alt="Drvene police pune gotovih keramičkih posuda, vaza i činija" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1766848482243-4379ac576b1d?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img src="https://images.unsplash.com/photo-1766848482243-4379ac576b1d?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="1503"
+                   alt="Dve neglazirane ručno izrađene šolje na teksturisanoj podlozi" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item g-wide reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1753164725882-59cb4bd142f9?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img style="object-position: 50% 55%" src="https://images.unsplash.com/photo-1753164725882-59cb4bd142f9?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="563"
+                   alt="Stariji grnčar oblikuje posudu na točku u studiju punom keramike" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item g-wide reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1725169412537-acd1cd15e10f?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img style="object-position: 50% 78%" src="https://images.unsplash.com/photo-1725169412537-acd1cd15e10f?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="667"
+                   alt="Niz ručno izrađenih činija talasastih oblika u zemljanim i pastelnim glazurama" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+          <li class="g-item g-wide reveal">
+            <button class="g-btn" type="button" data-full="https://images.unsplash.com/photo-1753164727417-1d814202aaf0?auto=format&amp;fit=max&amp;w=1800&amp;q=80">
+              <img style="object-position: 50% 18%" src="https://images.unsplash.com/photo-1753164727417-1d814202aaf0?auto=format&amp;fit=max&amp;w=900&amp;q=72" width="1000" height="563"
+                   alt="Stariji majstor i mlada polaznica zajedno rade sa glinom u studiju" loading="lazy" decoding="async">
+              <span class="visually-hidden">Otvori uvećan prikaz</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. KONTAKT I PRIJAVA
+         ============================================================ -->
+    <section class="section signup" id="kontakt" aria-labelledby="prijava-naslov">
+      <div class="container signup-grid">
+        <div class="signup-intro reveal">
+          <h2 class="section-title" id="prijava-naslov">Rezerviši svoje mesto</h2>
+          <p class="section-lead">Prijavi se na radionicu i napravi prvi korak u svoju kreativnu priču. Pošalji nam prijavu, a mi ćemo ti se javiti sa dodatnim informacijama.</p>
+
+          <!-- PRIVREMENI kontakt podaci – zameniti stvarnim podacima studija. -->
+          <dl class="contact-list">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@atelierterra.example">info@atelierterra.example</a></dd>
+            </div>
+            <div>
+              <dt>Adresa</dt>
+              <dd>Ulica i broj, Grad</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-card reveal" id="prijava" tabindex="-1">
+          <form class="signup-form" action="#" method="post" novalidate data-signup-form>
+            <p class="form-required-note"><span aria-hidden="true">*</span> Obavezna polja</p>
+
+            <div class="field">
+              <label for="ime">Ime i prezime <span class="req" aria-hidden="true">*</span></label>
+              <input id="ime" name="ime" type="text" autocomplete="name" required aria-describedby="ime-greska">
+              <p class="field-error" id="ime-greska" aria-live="polite"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="email">Email adresa <span class="req" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-greska">
+                <p class="field-error" id="email-greska" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="telefon">Broj telefona <span class="req" aria-hidden="true">*</span></label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="telefon-greska">
+                <p class="field-error" id="telefon-greska" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="radionica">Izbor radionice <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="radionica" name="radionica" required aria-describedby="radionica-greska">
+                  <option value="">Izaberi radionicu</option>
+                  <option value="uvod-u-keramiku">Uvod u keramiku</option>
+                  <option value="grncarski-tocak">Grnčarski točak</option>
+                  <option value="dekoracija-i-glaziranje">Dekoracija i glaziranje</option>
+                  <option value="kreativno-druzenje">Kreativno druženje</option>
+                </select>
+              </div>
+              <p class="field-error" id="radionica-greska" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="paket">Paket ili pojedinačni termin <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="paket" name="paket" required aria-describedby="paket-greska">
+                  <option value="">Izaberi opciju</option>
+                  <option value="paket-4-termina">Paket od četiri termina – 12.000 RSD</option>
+                  <option value="pojedinacni-termin">Pojedinačni termin – 3.500 RSD</option>
+                </select>
+              </div>
+              <p class="field-error" id="paket-greska" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="poruka">Poruka <span class="optional">(opciono)</span></label>
+              <textarea id="poruka" name="poruka" rows="4"></textarea>
+            </div>
+
+            <!-- Zamka za spam botove: ljudi ne vide ovo polje i ostavljaju ga praznim. -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="web-adresa">Ne popunjavati</label>
+              <input id="web-adresa" name="web_adresa" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field field-check">
+              <input id="saglasnost" name="saglasnost" type="checkbox" value="da" required aria-describedby="saglasnost-greska">
+              <label for="saglasnost">Saglasan/na sam sa obradom podataka o ličnosti u skladu sa <a href="politika-privatnosti.html">politikom privatnosti</a>. <span class="req" aria-hidden="true">*</span></label>
+              <p class="field-error" id="saglasnost-greska" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn-primary btn-block btn-lg" type="submit" data-submit>
+              <span data-submit-label>Pošalji prijavu</span>
+            </button>
+
+            <div class="form-status" role="status" aria-live="polite" tabindex="-1" data-form-status hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       9. FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> ATELIER TERRA. Sva prava zadržana.</p>
+      <p>Fotografije: <a href="https://unsplash.com/" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LIGHTBOX (uvećan prikaz fotografija iz galerije)
+       ============================================================ -->
+  <dialog class="lightbox" aria-label="Uvećan prikaz fotografije" data-lightbox>
+    <figure class="lightbox-figure">
+      <img src="" alt="" data-lightbox-img>
+      <figcaption class="lightbox-caption">
+        <span data-lightbox-caption></span>
+        <span class="lightbox-count" data-lightbox-count></span>
+      </figcaption>
+    </figure>
+    <button class="lb-btn lb-close" type="button" data-lightbox-close aria-label="Zatvori uvećan prikaz">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" type="button" data-lightbox-prev aria-label="Prethodna fotografija">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="lb-btn lb-next" type="button" data-lightbox-next aria-label="Sledeća fotografija">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </dialog>
+
+  <script src="js/form-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

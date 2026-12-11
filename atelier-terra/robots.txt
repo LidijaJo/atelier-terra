@@ -1,0 +1,8 @@
+# ATELIER TERRA
+# Sajt je trenutno TEST verzija: stranice imaju oznaku <meta name="robots" content="noindex, nofollow">,
+# pa ih pretraživači ne prikazuju u rezultatima. Pristup se ovde namerno ne zabranjuje,
+# da bi pretraživači mogli da pročitaju tu oznaku.
+User-agent: *
+Allow: /
+
+Sitemap: https://atelier-terra.vercel.app/sitemap.xml
