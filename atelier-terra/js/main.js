@@ -49,7 +49,7 @@
       });
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
-  ['pocetak', 'o-nama', 'radionice', 'cene', 'proces', 'galerija', 'kontakt']
+  ['pocetak', 'o-nama', 'radionice', 'cene', 'proces', 'galerija', 'pitanja', 'kontakt']
     .map((id) => document.getElementById(id))
     .filter(Boolean)
     .forEach((section) => sectionObserver.observe(section));
@@ -118,6 +118,17 @@
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     reveals.forEach((el) => revealObserver.observe(el));
   }
+
+  /* Najčešća pitanja: u jednom trenutku otvoren je samo jedan odgovor.
+     Novi pregledači to rade sami (atribut name na <details>), a ovo je
+     rezerva za starije. */
+  const faqItems = $$('.faq-item');
+  faqItems.forEach((item) => {
+    item.addEventListener('toggle', () => {
+      if (!item.open) return;
+      faqItems.forEach((other) => { if (other !== item && other.open) other.open = false; });
+    });
+  });
 
   /* 4. Forma: reference koje koriste i ostali delovi skripte ------------ */
   const form = $('[data-signup-form]');
@@ -209,7 +220,7 @@
       return '';
     },
     radionica: (v) => (v ? '' : 'Izaberi radionicu.'),
-    paket: (v) => (v ? '' : 'Izaberi paket ili pojedinačni termin.'),
+    termin: (v) => (v ? '' : 'Izaberi termin.'),
     saglasnost: (_, el) => (el.checked ? '' : 'Potrebna je saglasnost za obradu podataka o ličnosti.')
   };
 
@@ -356,17 +367,18 @@
     data.delete('web_adresa');
     const selected = workshopSelect.options[workshopSelect.selectedIndex];
     data.set('radionica_naziv', selected ? selected.text : '');
-    const packageSelect = $('#paket', form);
-    const pkg = packageSelect.options[packageSelect.selectedIndex];
-    data.set('paket_naziv', pkg && pkg.value ? pkg.text : '');
+    const termSelect = $('#termin', form);
+    const term = termSelect.options[termSelect.selectedIndex];
+    data.set('termin_naziv', term && term.value ? term.text : '');
 
     setSending(true);
     try {
       await sendForm(data);
       form.reset();
       clearDraft();
-      setStatus('success', 'Hvala, prijava je poslata!',
-        'Javićemo ti se uskoro sa dodatnim informacijama o radionici i terminima.');
+      // Uspešno slanje: prelazak na stranu „Hvala na prijavi“ u istoj kartici
+      window.location.assign(IS_CYR ? 'prijava-uspesna-cir.html' : 'prijava-uspesna.html');
+      return;
     } catch (err) {
       console.error('[ATELIER TERRA] Slanje prijave nije uspelo:', err);
       setStatus('error', 'Slanje nije uspelo.',

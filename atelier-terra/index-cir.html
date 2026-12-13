@@ -72,13 +72,19 @@
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": [
           "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday"
+          "Thursday"
         ],
         "opens": "18:00",
         "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Tuesday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "12:00"
       }
     ],
     "hasOfferCatalog": {
@@ -131,6 +137,62 @@
         }
       ]
     }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Da li moram da imam prethodno iskustvo u radu sa keramikom?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ne. Radionice su namenjene i početnicima. Kroz svaki korak vodiće te naš tim, tako da možeš da uživaš u procesu i bez prethodnog iskustva."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kako funkcioniše paket od četiri termina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Paket obuhvata četiri radionice, koje se po pravilu održavaju jednom nedeljno, u istom danu i terminu. Ako ti više odgovara drugačiji raspored, možemo da razgovaramo o tome i proverimo da li je moguće da ga prilagodimo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Da li mogu da se prijavim samo za jedan termin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da. Možeš da izabereš pojedinačni termin, bez obaveze kupovine paketa."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Da li je sav materijal obezbeđen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da. Glina, alat, glazure i ostali materijali potrebni za rad obezbeđeni su u studiju."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kada mogu da preuzmem svoje gotove radove?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nakon oblikovanja, radovi prolaze kroz proces sušenja, pečenja i glaziranja. O tome kada će biti spremni za preuzimanje obavestićemo te u studiju."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kako se prijavljujem i da li je termin odmah potvrđen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Popuni prijavnu formu, a mi ćemo te kontaktirati kako bismo potvrdili dostupnost i dogovorili sve detalje."
+        }
+      }
+    ]
   }
   </script>
 
@@ -300,33 +362,26 @@
             </div>
           </li>
         </ul>
-      </div>
-    </section>
 
-    <!-- ============================================================
-         5. TERMINI I CENE
-         ============================================================ -->
-    <section class="section pricing" id="cene" aria-labelledby="cene-naslov">
-      <div class="container pricing-grid">
-        <div class="pricing-intro reveal">
-          <h2 class="section-title" id="cene-naslov">Термини и цене</h2>
-          <p class="pricing-schedule">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Радионице се одржавају радним данима, у поподневном термину од 18 до 21 час.</span>
-          </p>
+        <!-- Termini i cene: isti za sve radionice, namerno nenametljivo -->
+        <div class="workshop-info reveal" id="cene">
+          <div class="workshop-info-col">
+            <h3 class="workshop-info-title">Термини</h3>
+            <dl class="info-list">
+              <div class="info-row"><dt>Понедељак</dt><dd>18–21 ч</dd></div>
+              <div class="info-row"><dt>Уторак</dt><dd>9–12 ч</dd></div>
+              <div class="info-row"><dt>Четвртак</dt><dd>18–21 ч</dd></div>
+              <div class="info-row"><dt>Петак</dt><dd>9–12 ч</dd></div>
+            </dl>
+          </div>
+          <div class="workshop-info-col">
+            <h3 class="workshop-info-title">Цене</h3>
+            <dl class="info-list">
+              <div class="info-row"><dt>Пакет од четири термина</dt><dd>12.000 RSD</dd></div>
+              <div class="info-row"><dt>Појединачни термин</dt><dd>3.500 RSD</dd></div>
+            </dl>
+          </div>
         </div>
-
-        <!-- Cenovnik u obliku liste: naziv, isprekidana linija, cena -->
-        <dl class="price-list reveal">
-          <div class="price-row">
-            <dt class="price-name">Пакет од четири термина</dt>
-            <dd class="price-amount"><span class="price-value">12.000</span> <span class="price-currency">RSD</span></dd>
-          </div>
-          <div class="price-row">
-            <dt class="price-name">Појединачни термин</dt>
-            <dd class="price-amount"><span class="price-value">3.500</span> <span class="price-currency">RSD</span></dd>
-          </div>
-        </dl>
       </div>
     </section>
 
@@ -483,7 +538,46 @@
     </section>
 
     <!-- ============================================================
-         8. KONTAKT I PRIJAVA
+         8. NAJČEŠĆA PITANJA
+         ============================================================ -->
+    <!-- Accordion na osnovu <details>/<summary>: radi i bez JavaScripta,
+         tastaturom (Enter/razmak) i na dodir; tekst je ceo u HTML-u. -->
+    <section class="section faq" id="pitanja" aria-labelledby="pitanja-naslov">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <h2 class="section-title" id="pitanja-naslov">Најчешћа питања</h2>
+        </div>
+        <div class="faq-list reveal">
+            <details class="faq-item" name="najcesca-pitanja">
+              <summary class="faq-question"><span>Да ли морам да имам претходно искуство у раду са керамиком?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Не. Радионице су намењене и почетницима. Кроз сваки корак водиће те наш тим, тако да можеш да уживаш у процесу и без претходног искуства.</p></div>
+            </details>
+            <details class="faq-item" name="najcesca-pitanja">
+              <summary class="faq-question"><span>Како функционише пакет од четири термина?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Пакет обухвата четири радионице, које се по правилу одржавају једном недељно, у истом дану и термину. Ако ти више одговара другачији распоред, можемо да разговарамо о томе и проверимо да ли је могуће да га прилагодимо.</p></div>
+            </details>
+            <details class="faq-item" name="najcesca-pitanja">
+              <summary class="faq-question"><span>Да ли могу да се пријавим само за један термин?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Да. Можеш да изабереш појединачни термин, без обавезе куповине пакета.</p></div>
+            </details>
+            <details class="faq-item" name="najcesca-pitanja">
+              <summary class="faq-question"><span>Да ли је сав материјал обезбеђен?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Да. Глина, алат, глазуре и остали материјали потребни за рад обезбеђени су у студију.</p></div>
+            </details>
+            <details class="faq-item" name="najcesca-pitanja">
+              <summary class="faq-question"><span>Када могу да преузмем своје готове радове?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Након обликовања, радови пролазе кроз процес сушења, печења и глазирања. О томе када ће бити спремни за преузимање обавестићемо те у студију.</p></div>
+            </details>
+            <details class="faq-item" name="najcesca-pitanja">
+              <summary class="faq-question"><span>Како се пријављујем и да ли је термин одмах потврђен?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Попуни пријавну форму, а ми ћемо те контактирати како бисмо потврдили доступност и договорили све детаље.</p></div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. KONTAKT I PRIJAVA
          ============================================================ -->
     <section class="section signup" id="kontakt" aria-labelledby="prijava-naslov">
       <div class="container signup-grid">
@@ -542,15 +636,17 @@
             </div>
 
             <div class="field">
-              <label for="paket">Пакет или појединачни термин <span class="req" aria-hidden="true">*</span></label>
+              <label for="termin">Избор термина <span class="req" aria-hidden="true">*</span></label>
               <div class="select-wrap">
-                <select id="paket" name="paket" required aria-describedby="paket-greska">
-                  <option value="">Изабери опцију</option>
-                  <option value="paket-4-termina">Пакет од четири термина – 12.000 RSD</option>
-                  <option value="pojedinacni-termin">Појединачни термин – 3.500 RSD</option>
+                <select id="termin" name="termin" required aria-describedby="termin-greska">
+                  <option value="">Изабери термин</option>
+                  <option value="ponedeljak-18-21">Понедељак, 18–21 ч</option>
+                  <option value="cetvrtak-18-21">Четвртак, 18–21 ч</option>
+                  <option value="utorak-9-12">Уторак, 9–12 ч</option>
+                  <option value="petak-9-12">Петак, 9–12 ч</option>
                 </select>
               </div>
-              <p class="field-error" id="paket-greska" aria-live="polite"></p>
+              <p class="field-error" id="termin-greska" aria-live="polite"></p>
             </div>
 
             <div class="field">

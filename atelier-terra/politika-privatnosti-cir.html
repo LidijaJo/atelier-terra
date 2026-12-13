@@ -17,25 +17,38 @@
     .policy .section-title { max-width: none; margin-bottom: 1.5rem; }
     .policy p { max-width: 62ch; color: var(--brown-soft); }
     .policy p + p { margin-top: 1rem; }
-    .policy-note { margin-block: 2rem; padding: 1.25rem 1.5rem; background: var(--white); border-left: 3px solid var(--terracotta); }
-    .policy-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .policy-note { margin-block: 2rem; padding: 1.25rem 1.5rem; background: var(--sand); border-left: 3px solid var(--terracotta); border-radius: 0 var(--radius) var(--radius) 0; }
   </style>
 </head>
-<body>
-  <main class="container policy">
-    <div class="policy-top">
-      <a class="brand" href="index-cir.html">
+<body class="page-simple">
+  <!-- Jednostavno zaglavlje: logo vodi na početnu stranu, desno izbor pisma -->
+  <header class="simple-header">
+    <div class="container simple-header-inner">
+      <a class="brand" href="index-cir.html" aria-label="ATELIER TERRA – назад на почетну страну">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <path d="M14 7h12M16 7c0 4-7 7-7 16 0 6 5 10 11 10s11-4 11-10c0-9-7-12-7-16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M11.5 22.5c5 2 12 2 17 0" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
+        </svg>
         <span class="brand-name">Atelier Terra</span>
       </a>
       <!-- lang-switch --><div class="lang-switch" role="group" aria-label="Писмо"><a class="lang-link" href="politika-privatnosti.html" lang="sr-Latn" hreflang="sr-Latn" title="Latinica" data-lang-link>Lat</a><span class="lang-sep" aria-hidden="true">/</span><span class="lang-link is-current" aria-current="page" lang="sr-Cyrl">Ћир</span></div><!-- /lang-switch -->
     </div>
-    <div style="margin-top: 3rem">
-      <h1 class="section-title">Политика приватности</h1>
-      <!-- PRIVREMENA STRANICA: zameniti stvarnim tekstom politike privatnosti. -->
-      <p class="policy-note">Ово је привремена страница. Текст политике приватности биће објављен пре покретања пријава на радионице.</p>
-      <p>Овде ће бити описано који се подаци о личности прикупљају путем форме за пријаву, у коју сврху се користе, колико дуго се чувају и како можеш остварити своја права у вези са њима.</p>
-      <p style="margin-top: 2.5rem"><a class="btn btn-outline" href="index-cir.html#prijava">Назад на пријаву</a></p>
-    </div>
+  </header>
+
+  <main class="container policy">
+    <h1 class="section-title">Политика приватности</h1>
+    <!-- PRIVREMENA STRANICA: zameniti stvarnim tekstom politike privatnosti. -->
+    <p class="policy-note">Ово је привремена страница. Текст политике приватности биће објављен пре покретања пријава на радионице.</p>
+    <p>Овде ће бити описано који се подаци о личности прикупљају путем форме за пријаву, у коју сврху се користе, колико дуго се чувају и како можеш остварити своја права у вези са њима.</p>
+    <p style="margin-top: 2.5rem"><a class="btn btn-outline" href="index-cir.html#prijava">Назад на пријаву</a></p>
   </main>
+
+  <!-- Isti sadržaj kao footer početne strane, u boji pozadine ove strane -->
+  <footer class="simple-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 ATELIER TERRA. Сва права задржана.</p>
+      <p>Фотографије: <a href="https://unsplash.com/" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
 </body>
 </html>

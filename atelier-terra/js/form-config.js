@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    Prijave se šalju na Make (make.com) webhook, kao POST zahtev sa
    FormData telom. Polja: ime, email, telefon, radionica, radionica_naziv,
-   paket, paket_naziv, poruka, saglasnost.
+   termin, termin_naziv, poruka, saglasnost.
 
    Ako `endpoint` ostane prazan, forma proverava unete podatke, ali NE šalje
    prijavu i posetiocu jasno kaže da slanje još nije aktivno.
