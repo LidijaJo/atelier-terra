@@ -940,7 +940,7 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
 
 .contact-map { margin-top: 2rem; }
 .contact-map-frame {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   border-radius: var(--radius);
   border: 1px solid rgba(57, 52, 47, .22);
@@ -953,9 +953,13 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
   border: 0;
   filter: saturate(.7) sepia(.12);
 }
-.contact-map figcaption { margin-top: .75rem; font-size: .9375rem; }
-.contact-map figcaption a { text-decoration-color: var(--terracotta); text-underline-offset: .2em; }
-.contact-map figcaption a:hover { color: var(--terracotta-ink); }
+/* Desktop: mapa se proteže do donje ivice forme. */
+@media (min-width: 901px) {
+  .signup-grid { align-items: stretch; }
+  .signup-intro { display: flex; flex-direction: column; }
+  .contact-map { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 16rem; }
+  .contact-map-frame { flex: 1 1 auto; aspect-ratio: auto; }
+}
 
 .form-card {
   background: var(--ivory);
@@ -1085,9 +1089,9 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
 @media (max-width: 900px) {
   .signup-grid { grid-template-columns: minmax(0, 1fr); }
   .contact-list { margin-top: 2rem; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
-  .contact-map-frame { aspect-ratio: 16 / 10; }
 }
 @media (max-width: 560px) {
+  .contact-list { grid-template-columns: minmax(0, 1fr); }
   .field-row { grid-template-columns: minmax(0, 1fr); }
   .form-card { margin-inline: calc(var(--gutter) * -.4); }
 }
