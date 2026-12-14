@@ -42,7 +42,7 @@
 
   <link rel="stylesheet" href="css/styles.css">
 
-  <!-- Strukturisani podaci (JSON-LD). PRIVREMENI: adresa, telefon i email – zameniti stvarnim podacima,
+  <!-- Strukturisani podaci (JSON-LD). PRIVREMENI: telefon i email – zameniti stvarnim podacima,
        isto kao na stranici. Ocene i recenzije se namerno ne upisuju. -->
   <script type="application/ld+json">
   {
@@ -58,8 +58,8 @@
     "email": "info@atelierterra.example",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Ulica i broj",
-      "addressLocality": "Grad",
+      "streetAddress": "Katanićeva 0",
+      "addressLocality": "Beograd",
       "addressCountry": "RS"
     },
     "areaServed": {
@@ -593,9 +593,17 @@
             </div>
             <div>
               <dt>Adresa</dt>
-              <dd>Ulica i broj, Grad</dd>
+              <dd>Katanićeva 0, Beograd</dd>
             </div>
           </dl>
+
+          <!-- Mapa (Google Maps, bez API ključa). Učitava se tek kada se sekcija približi ekranu. -->
+          <figure class="contact-map">
+            <div class="contact-map-frame">
+              <iframe src="https://maps.google.com/maps?q=Katani%C4%87eva%2C%20Beograd&amp;z=16&amp;hl=sr&amp;output=embed" title="Mapa: Katanićeva 0, Beograd" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <figcaption><a href="https://www.google.com/maps/search/?api=1&amp;query=Katani%C4%87eva%2C%20Beograd" target="_blank" rel="noopener">Otvori u Google mapama<span class="visually-hidden"> (otvara se u novom prozoru)</span></a></figcaption>
+          </figure>
         </div>
 
         <div class="form-card reveal" id="prijava" tabindex="-1">
