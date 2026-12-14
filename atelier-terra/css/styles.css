@@ -965,14 +965,14 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
 }
 .contact-map-canvas .leaflet-control-zoom a {
   width: 34px; height: 34px; line-height: 32px;
-  background: var(--ivory);
+  background: var(--sand);
   color: var(--brown);
   border-bottom-color: rgba(57, 52, 47, .14);
   font: 400 1.25rem/32px var(--font-sans);
 }
-.contact-map-canvas .leaflet-control-zoom a:hover { background: var(--sand); color: var(--brown); }
+.contact-map-canvas .leaflet-control-zoom a:hover { background: #CDBCA5; color: var(--brown); }
 .contact-map-canvas .leaflet-control-attribution {
-  background: rgba(245, 241, 233, .85);
+  background: rgba(220, 205, 185, .9);
   color: var(--brown-soft);
   font-size: .6875rem;
   border-top-left-radius: 4px;
@@ -1001,7 +1001,7 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
   padding: .35rem .65rem;
   border-radius: 6px;
   border-left: 3px solid var(--olive);
-  background: var(--ivory);
+  background: var(--sand);
   color: var(--brown);
   font-size: .8125rem;
   font-weight: 500;
@@ -1019,7 +1019,7 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
   padding: .55rem .9rem;
   border-radius: var(--radius);
   border: 1px solid rgba(57, 52, 47, .14);
-  background: var(--ivory);
+  background: var(--sand);
   color: var(--brown);
   font-size: .875rem;
   font-weight: 500;
