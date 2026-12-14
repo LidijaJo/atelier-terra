@@ -947,24 +947,78 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
   background: var(--sand);
 }
 .contact-map-frame { position: relative; }
-/* Google-ov okvir sa adresom (gore levo) ostaje van vidljivog dela: iframe je pomeren nagore. */
-.contact-map-frame iframe {
+.contact-map-canvas {
   position: absolute;
-  top: -110px;
-  left: 0;
-  display: block;
-  width: 100%;
-  height: calc(100% + 110px);
-  border: 0;
-  filter: saturate(.7) sepia(.12);
+  inset: 0;
+  background: var(--sand);
+  font-family: var(--font-sans);
+  z-index: 0;
 }
+/* Podloga mape: svetli delovi tamno bež (#DCCDB9), tamniji terakota (#B7795B). SVG filter #mapa-ton je u index.html. */
+.contact-map-canvas .leaflet-tile-pane { filter: url(#mapa-ton); }
+.contact-map-canvas.leaflet-container { background: var(--sand); }
+.contact-map-canvas .leaflet-control-zoom {
+  border: 1px solid rgba(57, 52, 47, .14);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 16px -10px rgba(57, 52, 47, .5);
+  overflow: hidden;
+}
+.contact-map-canvas .leaflet-control-zoom a {
+  width: 34px; height: 34px; line-height: 32px;
+  background: var(--ivory);
+  color: var(--brown);
+  border-bottom-color: rgba(57, 52, 47, .14);
+  font: 400 1.25rem/32px var(--font-sans);
+}
+.contact-map-canvas .leaflet-control-zoom a:hover { background: var(--sand); color: var(--brown); }
+.contact-map-canvas .leaflet-control-attribution {
+  background: rgba(245, 241, 233, .85);
+  color: var(--brown-soft);
+  font-size: .6875rem;
+  border-top-left-radius: 4px;
+}
+.contact-map-canvas .leaflet-control-attribution a { color: var(--brown); }
+.contact-map-canvas a:focus-visible { outline: 2px solid var(--terracotta-deep); outline-offset: 1px; }
+
+/* Pin (maslinasto zelen) i natpis pored njega. */
+.map-pin { position: relative; }
+.map-pin-dot {
+  position: absolute;
+  left: 0; top: 0;
+  width: 22px; height: 22px;
+  margin: -11px 0 0 -11px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: var(--olive);
+  border: 3px solid var(--ivory);
+  box-shadow: 0 0 0 6px rgba(114, 118, 95, .28), 0 4px 10px rgba(57, 52, 47, .35);
+}
+.map-pin-label {
+  position: absolute;
+  left: 20px; top: 0;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  padding: .35rem .65rem;
+  border-radius: 6px;
+  border-left: 3px solid var(--olive);
+  background: var(--ivory);
+  color: var(--brown);
+  font-size: .8125rem;
+  font-weight: 500;
+  box-shadow: 0 6px 16px -8px rgba(57, 52, 47, .45);
+}
+
 .contact-map-btn {
   position: absolute;
-  top: .75rem;
   left: .75rem;
-  z-index: 1;
-  padding: .5rem .9rem;
+  bottom: .75rem;
+  z-index: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .55rem .9rem;
   border-radius: var(--radius);
+  border: 1px solid rgba(57, 52, 47, .14);
   background: var(--ivory);
   color: var(--brown);
   font-size: .875rem;
@@ -973,8 +1027,9 @@ a.lang-link:hover { opacity: 1; text-decoration: underline; text-underline-offse
   box-shadow: 0 6px 16px -8px rgba(57, 52, 47, .45);
   transition: background-color .2s ease, color .2s ease;
 }
-.contact-map-btn:hover { background: var(--terracotta); color: #fff; }
-.contact-map-btn:focus-visible { outline: 2px solid var(--terracotta-deep, #9a5f44); outline-offset: 2px; }
+.contact-map-btn:hover { background: var(--terracotta); border-color: var(--terracotta); color: #fff; }
+.contact-map-btn:focus-visible { outline: 2px solid var(--terracotta-deep); outline-offset: 2px; }
+@media (max-width: 420px) { .map-pin-label { display: none; } }
 /* Desktop: mapa se proteže do donje ivice forme. */
 @media (min-width: 901px) {
   .signup-grid { align-items: stretch; }

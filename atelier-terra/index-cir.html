@@ -597,11 +597,13 @@
             </div>
           </dl>
 
-          <!-- Mapa (Google Maps, bez API ključa). Učitava se tek kada se sekcija približi ekranu. -->
+          <!-- Mapa (OpenStreetMap podloga preko Leaflet-a, lokalno u assets/vendor/leaflet).
+               Učitava se tek kada se sekcija približi ekranu; bez JS-a ostaje samo dugme. -->
           <div class="contact-map">
             <div class="contact-map-frame">
-              <iframe src="https://maps.google.com/maps?q=Katani%C4%87eva%2012a%2C%20Beograd&amp;z=16&amp;hl=sr&amp;output=embed" title="Мапа: Катанићева 12а, Београд" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-              <a class="contact-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Katani%C4%87eva%2012a%2C%20Beograd" target="_blank" rel="noopener">Већа мапа<span class="visually-hidden"> (отвара се у новом прозору)</span></a>
+              <svg class="visually-hidden" aria-hidden="true" focusable="false" width="0" height="0"><filter id="mapa-ton" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues="0.541 0.718 0.863"/><feFuncG type="table" tableValues="0.325 0.475 0.804"/><feFuncB type="table" tableValues="0.224 0.357 0.725"/></feComponentTransfer></filter></svg>
+              <div class="contact-map-canvas" data-map data-lat="44.7998098" data-lng="20.4702385" role="region" aria-label="Мапа: Катанићева 12а, Београд"></div>
+              <a class="contact-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Katani%C4%87eva%2012a%2C%20Beograd" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 21 3l-8 18-2-8-8-2Z"/></svg>Навигација до радионице<span class="visually-hidden"> (отвара се у новом прозору)</span></a>
             </div>
           </div>
         </div>

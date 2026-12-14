@@ -389,6 +389,68 @@
     }
   });
 
+  /* Mapa (Leaflet, lokalno) -------------------------------------------------
+     Leaflet i podloga se učitavaju tek kada se mapa približi ekranu. */
+  const mapEl = $('[data-map]');
+  if (mapEl) {
+    const lat = parseFloat(mapEl.dataset.lat);
+    const lng = parseFloat(mapEl.dataset.lng);
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const loadLeaflet = () => new Promise((resolve, reject) => {
+      if (window.L) return resolve(window.L);
+      const css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = 'assets/vendor/leaflet/leaflet.css';
+      document.head.appendChild(css);
+      const js = document.createElement('script');
+      js.src = 'assets/vendor/leaflet/leaflet.js';
+      js.onload = () => resolve(window.L);
+      js.onerror = reject;
+      document.head.appendChild(js);
+    });
+
+    const initMap = () => {
+      loadLeaflet().then((L) => {
+        const map = L.map(mapEl, {
+          center: [lat, lng],
+          zoom: 16,
+          minZoom: 12,
+          maxZoom: 19,
+          scrollWheelZoom: false,
+          dragging: !L.Browser.mobile,
+          tap: false,
+          zoomAnimation: !reduce,
+          fadeAnimation: !reduce,
+          markerZoomAnimation: !reduce,
+          attributionControl: true
+        });
+        map.attributionControl.setPrefix(false);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+        }).addTo(map);
+
+        const icon = L.divIcon({
+          className: 'map-pin',
+          html: '<span class="map-pin-dot"></span><span class="map-pin-label">ATELIER TERRA · ' + t('Katanićeva 12a') + '</span>',
+          iconSize: [0, 0],
+          iconAnchor: [0, 0]
+        });
+        L.marker([lat, lng], { icon, keyboard: false, interactive: false }).addTo(map);
+      }).catch(() => { /* bez mape ostaje dugme za navigaciju */ });
+    };
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) { io.disconnect(); initMap(); }
+      }, { rootMargin: '400px 0px' });
+      io.observe(mapEl);
+    } else {
+      initMap();
+    }
+  }
+
   /* Godina u footeru ------------------------------------------------------ */
   const year = $('[data-year]');
   if (year) year.textContent = String(new Date().getFullYear());
